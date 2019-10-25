@@ -100,7 +100,9 @@ Je kunt met Windows zelf al gemakkelijk windows naast elkaar zetten of onder elk
 
 Have a look at [MacMenuBar](https://macmenubar.com/). Any handy utilities our applications you want to install? You can look at [Powertoys](https://github.com/microsoft/PowerToys) for Windows.
 
-Ik heb Powertoys geïnstalleerd en ik heb de FancyZones geprobeerd wat daar onderdeel van is. Met FancyZones kun je zelf lay-outs instellen
+Ik heb Powertoys geïnstalleerd en ik heb de FancyZones geprobeerd wat daar onderdeel van is. Met FancyZones kun je zelf lay-outs instellen. Ik zie alleen het nut er niet helemaal van in, omdat je op Windows zelf met de Windows + arrow keys al gemakkelijk windows kan positioneren. Zodra je aangesloten bent op 2 monitoren kan ik het begrijpen dat FancyZones een meerwaarde heeft.
+
+Verder kan Powertoys helpen op het moment dat je even zoek bent met shortcuts.
 
 ## IMO (1:00h)
 
