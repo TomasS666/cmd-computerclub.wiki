@@ -79,11 +79,14 @@ Hieronder is de search engine van DuckDuckGo te zien. Wat mij opvalt is dat je v
 
 ![search engine](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/duckduckgo-extension-search-engine.png)
 
+Dit is de overview van DuckDuckgo als je de extensie opent op een website. In dit geval bol.com. Wat ik tof vind is dat je gelijk kunt zien welke partijen het grootste aandeel hebben als het gaat om tracking scripts.
 
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/duckduck-extension-overview.png)
 
+Voor details over de tracking software kun je op deze plek kijken.
 
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/duck-duck-trackers.png)
+
 ### Ublock
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/block-popups-ublock.png)
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/ublock-log.png)
