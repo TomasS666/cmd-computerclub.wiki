@@ -113,4 +113,4 @@ Powertools. (n.d.). Usage [Photograph]. Retrieved from https://github.com/micros
 ****Automate everything****
 **Listen to [this Syntax.fm](https://syntax.fm/show/181/hasty-treat-automating-stuff) podcast episode about automating stuff. Did you get any more ideas? You can also watch the [hackertools MIT](https://hacker-tools.github.io/os-customization/) video&#39;s about OS customization. Any advanced things you would like to try?**
 
-Ik heb ernaar geluisterd en ik vind het zeker interessant, maar ik zou niet zo goed weten waar ik moet beginnen met het opzetten van woo
+Ik heb ernaar geluisterd en ik vind het zeker interessant. Ik heb geen Mac dus ik kan geen Alfred draaien. Daarom heb ik een alternatief gevonden die ik een tijdje ga uitproberen. Namelijk **Wox**.
