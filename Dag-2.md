@@ -88,12 +88,14 @@ _**Open source software is software where the source code of that program is pub
 
 _**Find and [open-source alternative](https://toolbox.bitsoffreedom.nl/playlist/essentieel/6/) for a piece of software you are using. Photoshop alternative? Twitter alternative?**_
 
-Ik hrb 
+Ik heb Funkwhale gevonden. Dit is een alternatief voor Spotify, maar geweldig is het niet helemaal omdat veel artiesten nu eenmaal niet te vinden zijn op Funkwhale. Dat is al genoeg reden voor mij om af te haken. Op het mome
 
 
 **Assignment 2.6**
 
 Does open-source mean that software is free? What does [Gratis versus libre](https://en.wikipedia.org/wiki/Gratis_versus_libre)
+
+Open-source is in de meeste gevallen meer "libre" dan gratis. Het betekent dat je software vrij van restricties zou kunnen gebruiken en mogelijk mag herdistribueren. Een gratis programma betekent niet gelijk dat het libre is. Je kunt gebruik maken van het programma, maar mag het dan bijvoorbeeld niet zelf aanpassen, herdistribueren etc.
 
 #### Shell
 
@@ -103,6 +105,10 @@ Operating system use either a command-line interface (CLI) or graphical user int
 
 _**Try out some commands! Make a folder, rename something or create a new text file.**_
 Ik heb een aantal commando's uitgeprobeerd in de Command Prompt. Zo heb ik dir gebruikt om te kijken wat er allemaal in een map staat bijvoorbeeld shutdown om je laptop uit te laten zetten. Shutdown kun je ook een flag meegeven waarin je aangeeft hoelang het duur voordat je laptop of pc wordt afgesloten. 
+
+Ook heb ik geprobeert mijn bash terminal veel meer te gebruiken i.p.v. Graphical User Interface. Als ik nu een website wil klaar zetten maak ik de mappen en bestanden aan via de CLI. Als je hier steeds behendiger in wordt gaat het steeds sneller en merk je eigenlijk dat het een hoop moeite bespaart. Commando's die ik gebruik zijn cd (change directory), ls om te zien wat voor bestanden er allemaal in de huidige map staan, touch om bestanden aan te maken en mkdir om folders aan te maken.
+
+Uiteraard kan dit nog veel beter en sneller en zal ik mij hier wat meer in gaan verdiepen.
 
 ## 3. Backups
 
