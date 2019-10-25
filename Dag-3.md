@@ -102,9 +102,15 @@ Have a look at [MacMenuBar](https://macmenubar.com/). Any handy utilities our ap
 
 Ik heb Powertoys geïnstalleerd en ik heb de FancyZones geprobeerd wat daar onderdeel van is. Met FancyZones kun je zelf lay-outs instellen. Ik zie alleen het nut er niet helemaal van in, omdat je op Windows zelf met de Windows + arrow keys al gemakkelijk windows kan positioneren. Zodra je aangesloten bent op 2 monitoren kan ik het begrijpen dat FancyZones een meerwaarde heeft.
 
-Verder kan Powertoys helpen op het moment dat je even zoek bent met shortcuts.
+Verder kan Powertoys helpen op het moment dat je even zoek bent met shortcuts. Als je de windows key ingedrukt blijft houden verschijnt onderstaande scherm. Ik kan helaas zelf niet een screenshot omdat het scherm direct verdwijnt, daarom heb ik een voorbeeld van de github pagina van powertoys.
+
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%203/usage.png)
+
+Powertools. (n.d.). Usage [Photograph]. Retrieved from https://github.com/microsoft/PowerToys/tree/master/src/modules/shortcut_guide
 
 ## IMO (1:00h)
 
-**Automate everything**
-Listen to [this Syntax.fm](https://syntax.fm/show/181/hasty-treat-automating-stuff) podcast episode about automating stuff. Did you get any more ideas? You can also watch the [hackertools MIT](https://hacker-tools.github.io/os-customization/) video&#39;s about OS customization. Any advanced things you would like to try?
+****Automate everything****
+**Listen to [this Syntax.fm](https://syntax.fm/show/181/hasty-treat-automating-stuff) podcast episode about automating stuff. Did you get any more ideas? You can also watch the [hackertools MIT](https://hacker-tools.github.io/os-customization/) video&#39;s about OS customization. Any advanced things you would like to try?**
+
+Ik heb ernaar geluisterd en ik vind het zeker interessant, maar ik zou niet zo goed weten waar ik moet beginnen met het opzetten van woo
