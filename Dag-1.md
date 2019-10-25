@@ -1,1 +1,87 @@
-### Privacy
+## **1. Online Identity**
+
+**Assignment 1.0**
+
+Search the person on the web and see what information you can find about that person. Then introduce that person to the group based on the information you find.
+
+Voor de Online Identity opdracht ging ik kijken naar hoeveel ik kon vinden over Kevin. Dat was nog best schrikbarend. Eigenlijk weet je ook wel dat er veel te vinden is over een persoon, vooral op Social media zoals Facebook, Insta, LinkedIn etc. Maar als je alles op een rij zet naast elkaar, dan is het misschien meer dan je lief is. Ik vond zijn voormalige werkgevers tot jaren geleden, elke plek waar hij naar school ging, zelfs familieleden waarop ik eventueel ook nog op door had kunnen zoeken etc.
+
+Als je alle data op een rij zet, verteld Danny terecht dat je iemand hier op veel verschillende manieren mee kunt exploiteren. En zonder al te veel moeite. Allemaal vanaf je zolderkamer.
+
+## **2. Social Media**
+
+We share a large part of our lives on social media. Be careful about the information you share online. Often people share personal information such as tickets, drivers license and passports.  **It&#39;s mostly a matter of realising what the risks are to you.**  The Internet never forgets.
+
+**Assignment 2.0**
+
+Have a look at what you shared on social media (instagram, twitter, old tumblr accounts?) and do a check-up, anything you want to delete? Did you ever share information you wish you kept private?
+
+Ja, ik was jaren terug veel actiever op Facebook en als ik terugkijk denk ik dat ik af en toe ook gewoon mijn mond kon houden. Denk aan posts dat ik weer uit was met 20 anderen vrienden. Ja, wie heeft dat niet gedaan, zo werd ik in soortgelijke posts getagd. Het lijkt misschien onschuldig, maar als je profiel openbaar is en je weet waar iemand ongeveer woont en je weet meer van een persoon en je weet waar hij uithangt… Dan hebben inbrekers vrij spel, om maar een voorbeeld te noemen. En daarbuiten staat er gewoon nog wat gênante dingen op Facebook die je was vergeten, maar Facebook niet. Wat als ook als deze potentiele data inzichtelijk wordt voor een potentiele werkgever? Daar wordt je dan terecht of onterecht wel op beoordeelt.
+
+**Assignment 2.1**
+
+Download your data from a social media channel and have a look at it. You can use [My Data Done Right](https://www.mydatadoneright.eu/) a project by [Bits of Freedom](https://www.bitsoffreedom.nl/) to access, remove, correct, or move your data.
+
+Ik heb mijn data bekeken. Je weet dat dit soort bedrijven jouw data beheren en toch houdt je je er niet altijd mee bezig. Dit zijn wel eye-openers want zodra je alle data naast elkaar ziet liggen schrik je toch. Facebook had zelfs een map met alle facial-recognition samples. Ik heb deze optie gelijk uit kunnen zetten, maar het zal nooit van het web verdwijnen.
+
+Ook waren er pagina&#39;s binnen de data waarin stond vermeld onder wat voor doelgroep het gros van mijn vrienden valt. &quot;starting adult life&quot;. Klinkt misschien wat algemeen, maar als dit de top van de ijsberg is die Facebook met ons deelt, wat zit er dan nog meer verstopt onder water?
+
+
+
+
+
+**Assignment 2.2**
+
+Most services store all your activity to make those services &#39;more useful for you&#39;. Have a look at the [Google MyActivity page](https://myactivity.google.com/myactivity) and the [Google Maps Timeline](https://www.google.com/maps/timeline?pb). Feel weird yet? You can choose to [automatically delete your](https://www.youtube.com/watch?v=Ut0xfrp1-rI) activity (such as youTube history).
+
+Ik heb gekeken naar myactivity en ook dat is best heftig. Het gaat veel verder dan alleen je geschiedenis. Er wordt ook helemaal beschreven waar je een keer op google maps keek en in welke regio etc.
+
+De google maps time line viel mee. Ik heb het bij anderen bekeken en dat was wel schokkend. Je kon precies de route naar werk, naar de supermarkt en terug naar huis inzien op een bepaalde datum. Ook alle hotels, winkels, horeca gelegenheden stonden geregistreerd.
+
+Bij mij was er eigenlijk niets te zien, wat wel gek ik. Ik gebruik Google Maps weleens, maar niet heel vaak. Als ik het gebruik zet ik mijn gps aan en zodra ik op mijn bestemming aankom zet ik mijn gps weer uit. Dan zou je verwachten dat ze dat soort momenten ook vastleggen, maar dat lijkt niet zo. Ik heb ook op mijn andere Google account gekeken maar daar gebeurde precies hetzelfde.
+
+## **3. Communication**
+
+We connect with people. We send lots of digital messages, let&#39;s do that safe, secure and private. You&#39;ll usually want service that has [end-to-end encryption](https://watchyourhack.com/#end-to-end-encryption).
+
+**Assignment 3.0**
+
+Have a look at some of the chat services you are using. Do they use end-to-end encryption? WhatsApp is owned by Facebook; a company that makes its money by collecting as much information about its users as it can. Can you find an alternative to WhatsApp?
+
+Ik heb Kik gebruikt en Between. Beide gratis,
+
+## **4. Browsers**
+
+While surfing the web you are bombarded with ads. Those are annoying but websites also install cookies and use trackers to follow you around websites. Browser extensions will block these sites.
+
+**Assignment 4.0:**
+
+Install a couple of _privacy-focused_ extensions and add-ons. [Privacytools.io](https://www.privacytools.io/browsers/) and the [Bits of Freedom Toolbox](https://toolbox.bitsoffreedom.nl/overzicht/categorie/add-ons/) are good lists of extensions to start with.
+
+Ik heb umatrix, ublock en duckduckgo privacy essentials geïnstalleerd. Umatrix houdt alle scripts in de gaten en is vooral bedoeld om ook cross-browser scripts in te zien zodat je handmatig per script alles kan uitschakelen of inschakelen. Het is een interessante extensie, maar je moet wel een beetje thuis zijn op het web om te snappen wat je precies doet en wat je allemaal kan doen met de extensie.
+
+Ook heb ik DuckDuckGo – Privacy Essentials geïnstalleerd. Met deze extensie…:
+
+**Assignment 4.1:**
+
+Try out a different browser then you are currently using. What are the differences? You are probably using chrome or safari. Have you ever tried [Brave](https://brave.com/), [Opera](https://www.opera.com/nl) or [Vivaldi](https://vivaldi.com/)?
+
+Waterfox
+
+**Assignment 4.2:**
+
+Make a diagram on how you think the internet works. Show after you enter a url in the address bar of a web browser, what happens?
+
+## **5. Virtual Private Networks**
+
+As soon as you connect to a public WiFi network, a VPN builds a digital tunnel for your data traffic. Others won&#39;t be able to see what you do on the internet
+
+**Read about VPNs on ** [**watchyourhack**](https://laatjeniethackmaken.nl/#gebruik-een-vpn)
+
+**Assignment 5.0**
+
+Get a piece of paper and in duo&#39;s try to explain a VPN in your own words. Research online, have a look at different services and write it down.
+
+**Assignment 5.1**
+
+Look at the diagram of _4.1_ where does the VPN fit in?
