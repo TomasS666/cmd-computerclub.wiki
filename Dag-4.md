@@ -1,0 +1,81 @@
+# Dag 4
+
+## 1. Hacking
+
+You should protect yourself from hackers. The chances of a hacker targeting you is very small. Hackers have roughly 6 ways to get into your account or device.
+
+**Read about hackers on ** [**watchyourhack**](https://laatjeniethackmaken.nl/#wat-zijn-hackers)
+
+**Assignment 1.0**
+
+Do a [Google security checkup](https://myaccount.google.com/security-checkup?hl=en&amp;pli=1) in the security settings. Have a look at when you last changed your passwords. Also check which devices are connected, any old smartphones?
+
+Voor deze opdracht heb ik mijn oude laptop uit de lijst van devices gehaald. Ik gebruik de oude laptop veel minder dan dat ik had gedacht en als ik daar echt weer wil inloggen dan is dat een kleine moeite. Zo beperk ik het aantal actieve apparaten.
+
+Verder is alles oké volgens Google. Mijn wachtwoorden zijn secure en veilig genoeg en Google beweert dat mijn gegevens niet op straat liggen.
+
+**Assignment 1.1**
+
+Can you spot fishing? Do the [Phishing Quiz](https://phishingquiz.withgoogle.com/)!
+
+Ik had 8 / 8 goed. Schouderklopje voor mijzelf. Nee ik vond het wel lastig, sommige mails zijn heel overtuigend spam of fishing, maar van het gevaar van bijlagen die direct worden ingeladen als preview en dat deze ook kwaadaardige middelen kunnen bevatten was ik minder op de hoogte.
+
+**Assignment 1.2**
+
+[Disable e-mail tracking](https://www.theverge.com/2019/7/3/20680903/email-pixel-trackers-how-to-stop-images-automatic-download) and remote content loading in mails.
+
+Ik heb bij meerdere emailproviders het automatisch binnenhalen van afbeeldingen uitgeschakeld en moet ik eerst permissie geven. Ik niet voldoende op de hoogte van het feit dat dit zulke risicofactoren met zich meedragen.
+
+**Assignment 1.3**
+
+Have a look at some of your photos on your computer or smartphone. Do any of them contain [exif](https://laatjeniethackmaken.nl/#let-op-locatiegegevens-in-fotos)[ data](https://laatjeniethackmaken.nl/#let-op-locatiegegevens-in-fotos)?
+
+Ik heb gekeken naar afbeeldingen op mijn telefoon en dezelfde afbeeldingen op mijn laptop om erachter te komen wat voor exif data de afbeeldingen allemaal bevatten
+
+**Assignment 1.4**
+
+[Generate virtual online IDs](https://www.theverge.com/2019/6/19/18691401/virtual-id-random-security-protection-email-phone-credit-cards-how-to-generate) such as temporary mail adresses or credit card numbers.
+
+**Assignment 1.5**
+
+Read about [PGP](https://toolbox.bitsoffreedom.nl/adviezen/sleutelbeheer/) on the Bits of Freedom Toolbox website. Can you explain this in your own words?
+
+## 2. Passwords
+
+A password manager stores all of your passwords in a digital vault and secures them with one single master password. They also automatically generate different passwords for each service.
+
+**Read about password managers on ** [**watchyourhack**](https://cmdcomputerclub.nl/watchyourhack)
+
+**Assignment 2.0**
+
+[Monitor](https://monitor.firefox.com/) if a database has been breached and if your credentials might be stolen.
+
+**Assignment 2.1**
+
+Read about [data breaches](https://datadetoxkit.org/en/security/breach) on the Data Detox Kit website.
+
+**Assignment 2.2**
+
+Download a [password manager](https://laatjeniethackmaken.nl/#password-managers) and try it out! You can also store keys, serial numbers etc. in a password manager. Not only passwords!
+
+**Assignment 2.3**
+
+Have a look at your online accounts of service you use often and see if they support [two-factor authentication](https://laatjeniethackmaken.nl/#tweestapsverificatie) (2fa) and enable it.
+
+**Assignment 2.4**
+
+What does a [security key](https://www.yubico.com/) do? [Read more about security keys here](https://paulstamatiou.com/getting-started-with-security-keys/).
+
+## 3. Devices
+
+**Assignment 3.0**
+
+Set your devices to [auto-lock](https://macpaw.com/how-to/lock-mac-screen) and enable a [lock screen message](https://www.macrumors.com/how-to/set-a-custom-mac-lock-screen-message/).
+
+**Assignment 3.1**
+
+Download a couple of [Security Tools](https://objective-see.com/products.html) and try them out!
+
+**Assignment 3.2**
+
+Read about Smartphone and Tablet security on [Watch Your Hack](https://laatjeniethackmaken.nl/#telefoon-en-tablet) and apply those steps to your device. (from &#39;encryption&#39; to &#39;backup&#39;.)
