@@ -50,6 +50,7 @@ _**You can also try out [IFTTT](https://ifttt.com/) to automate between multiple
 
 Ik heb IFTT even toegang gegeven tot mijn Spotify account. Ik luister naar zoveel muziek dat ik af en toe heel toffe nummers gewoon kwijtraak in mijn grote verzameling. Handmatig maak ik natuurlijk wel random playlists aan, maar veel goede nummers glippen hier tussendoor. Zonde. Daarom heb ik ingesteld dat IFTT mijn nieuwe nummers automatisch toevoegt aan een playlist. Gedurende een maand wordt deze playlist aangevuld met nieuwe nummers die ik toevoeg. Als er een nieuwe maand begint wordt er een nieuwe playlist aangemaakt met als titel de datum.
 
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%204/ifttt.png)
 
 
 ## 2. Hidden OS settings
@@ -57,10 +58,6 @@ Ik heb IFTT even toegang gegeven tot mijn Spotify account. Ik luister naar zovee
 **Assignment 2.0**
 
 There are a lot of &#39;hidden&#39; and &#39;secret&#39; settings that can only be enabled trough the command line. [Snazzylabs ](https://www.youtube.com/user/ThatSnazzyiPhoneGuy/videos)has some video&#39;s about them. Have a look at some of his video&#39;s and see if you can enable any additional settings.
-
-**Nerd Alert!**
-
-**Optional assignment** : _Have a look at what  __.dotfiles__  are and try to create your own  __.macos__  executable to set-up your computer._
 
 #### Keyboard remapping
 
@@ -73,12 +70,21 @@ There are a lot of &#39;hidden&#39; and &#39;secret&#39; settings that can only 
 **Assignment 2.2**
 
 Have a look at your keyboard and trackpad settings. What can you customize? Can you remap keys on your keyboard?
-
-
+Remapping van toetsen is niet direct mogelijk op Windows zonder externe tool. Ik heb wel tools van Toxic inbegrepen bij mijn OS. Hier kan ik wel cosmetische opties tot in detail instellen zoals de kleuren van mijn toetsenbord. Zo kan ik het toetsenbord eigenlijk per key zelfs een eigen kleur geven, de helderheid veranderen en verschillende profielen instellen zodat je kunt switchen tussen bijvoorbeeld een game mode en werk mode etc.
 
 **Assignment 2.3**
 
-Have a look at some common OS shortcuts, write down some your frequently use. Any new ones you did now of?
+_**Have a look at some common OS shortcuts, write down some your frequently use. Any new ones you did now of?**_
+
+Ik maak regelmatig gebruik van de volgende shortcuts:
+
+Ctrl + a = selecteer alles in een bepaalde context.
+Alt + tab = switch tussen verschillende windows / processen.
+Ctrl + F5 / Ctrl + shift + r = in de meeste browsers, pagina refreshen en cache legen of negeren.
+Windows + L = lockscreen.
+Windows + arrow keys = layout veranderen, windows positioneren.
+Windows + E = open explorer
+
 
 ## 3. Utilities
 
