@@ -154,9 +154,10 @@ Waarschijnlijk tussen de modem en de ISP
 
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/vpn.jpeg)
 
-_**The Great Hack uncovers the dark world of data exploitation. It shows the Cambridge Analytica/Facebook data scandal in great detail. Tomorrow, we are going to discuss the topics mentioned in the documentary.**_
+
 
 ## The Great Hack
+_**The Great Hack uncovers the dark world of data exploitation. It shows the Cambridge Analytica/Facebook data scandal in great detail. Tomorrow, we are going to discuss the topics mentioned in the documentary.**_
 
 The Great Hack was een indrukwekkende docu. Er zijn toch wel een paar frappante dingen die mij opvielen. Hoe kan het bijvoorbeeld dat een vrouw zoals Brittany Kaiser er nog zo goed vanaf is gekomen. Natuurlijk is het over en uit met Alexander Nix. Maar Brittany krijgt een laag kritiek en komt er nu voor mijn gevoel redelijk vanaf omdat ze wordt gezien als klokkenluider en iemand die de overheid helpt met advies rondom de digitale wereld omdat ze weet wat er allemaal heeft plaatsgevonden bij Cambridge Analytica. 
 
