@@ -88,13 +88,24 @@ Voor details over de tracking software kun je op deze plek kijken.
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/duck-duck-trackers.png)
 
 ### Ublock
+Ublock is een adblocker. Waarschijnlijk een stuk beter dan Adblocker Plus. Danny vertelde erover dat Adblocker Plus op een goed moment een soort van werd omgekocht door partijen. Advertenties van deze partijen werden dan wel doorgelaten. Dikke sell-out dus. 
+Bij Ublock heb je ook wat meer regie over wat er wel en niet wordt ingeladen op een website. Zo kun je pop-ups blokkeren, afbeeldingen en extern ingeladen fonts.
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/block-popups-ublock.png)
+
+Ublock heeft ook een log waarin je alle scripts kunt zien die ingeladen kunnen worden door een website.
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/ublock-log.png)
 ### HTTPS Everywhere
+HTTPS zorgt ervoor dat je ook op onbeveiligde websites toch een http secured verbinding hebt.
+
 ### uMatrix
+uMatrix is een extensie waarbij je handmatig ingeladen content en scripts kunt beheren. Je kunt aangeven wat je wel en niet ingeladen wilt hebben. 
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/umatrix.png)
+
+Ook uMatrix heeft een log waarin je alle scripts kunnen zien.
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/umatrix-log.png)
 **Assignment 4.1:**
+
+Ik begrijp het doel van uMatrix wel, maar ik vind dat ublock een meer gebruikersvriendelijke UI heeft. Wel zou uMatrix handig kunnen zijn als extra extensie waarin je nog net wat meer controle kunt uitoefenen.
 
 _**Try out a different browser then you are currently using. What are the differences? You are probably using chrome or safari. Have you ever tried [Brave](https://brave.com/), [Opera](https://www.opera.com/nl) or [Vivaldi](https://vivaldi.com/)?**_
 
@@ -142,3 +153,22 @@ _**Look at the diagram of _4.1_ where does the VPN fit in?**_
 Waarschijnlijk tussen de modem en de ISP
 
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/vpn.jpeg)
+
+_**The Great Hack uncovers the dark world of data exploitation. It shows the Cambridge Analytica/Facebook data scandal in great detail. Tomorrow, we are going to discuss the topics mentioned in the documentary.**_
+
+## The Great Hack
+
+The Great Hack was een indrukwekkende docu. Er zijn toch wel een paar frappante dingen die mij opvielen. Hoe kan het bijvoorbeeld dat een vrouw zoals Brittany Kaiser er nog zo goed vanaf is gekomen. Natuurlijk is het over en uit met Alexander Nix. Maar Brittany krijgt een laag kritiek en komt er nu voor mijn gevoel redelijk vanaf omdat ze wordt gezien als klokkenluider en iemand die de overheid helpt met advies rondom de digitale wereld omdat ze weet wat er allemaal heeft plaatsgevonden bij Cambridge Analytica. 
+
+Wat mij ook opvalt is dat het verzoek van David Carroll op "legitieme" wijze zolang wordt belemmert door Facebook. Hoe kan het zijn dat bedrijven zoals Facebook zolang ongestoord kunnen opereren. Moet er niet een wet komen die de ontwikkelingen stopt totdat er meer duidelijkheid komt? Ja misschien duurt dit jaren, maar in de tussentijd biedt Facebook zijn excuses aan en gaat gewoon ongehinderd verder. 
+
+### Na deze film
+Je weet dat het grootschalig verzamelen van data gebeurt. Ik weet ook de digitale wereld zo snel ontwikkelt dat de wet en regelgeving daaromheen het helemaal niet bijhoudt.
+
+Toch wel raar dat ik dan na dat al het nieuws over cambridge analytica een beetje was weggeëbd, gewoon gebruik bleef maken van Facebook. Ik heb mijn kop in het zand gestoken en eigenlijk excuses gevonden om het toch te gebruiken. Ik voelde niet direct een dreiging terwijl die er zeker wel is.
+
+Na het kijken van deze film heb ik de Facebook app van mijn telefoon afgehaald. Op mijn laptop gebruik ik eigenlijk nooit Facebook, op mijn telefoon dagelijks en veel te veel. Ik ben absoluut Facebook verslaafd. 
+
+Nee ik heb nog niet mijn account verwijdert, die stap voelt te groot. Ik probeer het alleen een tijd niet te gebruiken om te kijken of ik er nou echt daadwerkelijk wat aan mis. Het voelde onwennig aan het begin. Als ik even niets te doen had, ging ik naar die lege plek op mijn telefoon waar ik erachter kwam dat deze leeg was en dat ik eigenlijk automatisch naar Facebook wilde gaan. Best eng, nu zag ik pas hoe vaak ik eigenlijk onbewust Facebook open. For no reason.
+
+Ik blijf dit voorlopig doen en misschien dat ik verdere stappen onderneem binnenkort.
