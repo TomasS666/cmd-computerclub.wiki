@@ -88,7 +88,7 @@ _**Open source software is software where the source code of that program is pub
 
 _**Find and [open-source alternative](https://toolbox.bitsoffreedom.nl/playlist/essentieel/6/) for a piece of software you are using. Photoshop alternative? Twitter alternative?**_
 
-Ik heb Funkwhale gevonden. Dit is een alternatief voor Spotify, maar geweldig is het niet helemaal omdat veel artiesten nu eenmaal niet te vinden zijn op Funkwhale. Dat is al genoeg reden voor mij om af te haken. Op het mome
+Ik heb Funkwhale gevonden. Dit is een alternatief voor Spotify, maar geweldig is het niet helemaal omdat veel artiesten nu eenmaal niet te vinden zijn op Funkwhale. Dat is al genoeg reden voor mij om af te haken.
 
 
 **Assignment 2.6**
