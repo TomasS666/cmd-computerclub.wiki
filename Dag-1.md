@@ -41,14 +41,20 @@ Bij mij was er eigenlijk niets te zien, wat wel gek ik. Ik gebruik Google Maps w
 
 ## **3. Communication**
 
-We connect with people. We send lots of digital messages, let&#39;s do that safe, secure and private. You&#39;ll usually want service that has [end-to-end encryption](https://watchyourhack.com/#end-to-end-encryption).
+_**We connect with people. We send lots of digital messages, let&#39;s do that safe, secure and private. You&#39;ll usually want service that has [end-to-end encryption](https://watchyourhack.com/#end-to-end-encryption).**_
 
 **Assignment 3.0**
 
-Have a look at some of the chat services you are using. Do they use end-to-end encryption? WhatsApp is owned by Facebook; a company that makes its money by collecting as much information about its users as it can. Can you find an alternative to WhatsApp?
+_**Have a look at some of the chat services you are using. Do they use end-to-end encryption? WhatsApp is owned by Facebook; a company that makes its money by collecting as much information about its users as it can. Can you find an alternative to WhatsApp?**_
 
-Ik heb Kik gebruikt en Between. Beide gratis,
+Ik heb Kik gebruikt en Between. Beide gratis
 
+Between en Kik zijn beter dan Whatsapp, maar nog steeds gratis en na het scannen van de privacy statements blijft 
+het er toch bij dat ze hoe dan ook iets van data van je verzamelen. 
+
+![Kik logo](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/kik_logo_green.svg)
+
+**Bron:** Kik. (n.d.). Kik [Photograph]. Retrieved from https://www.kik.com/
 ## **4. Browsers**
 
 While surfing the web you are bombarded with ads. Those are annoying but websites also install cookies and use trackers to follow you around websites. Browser extensions will block these sites.
