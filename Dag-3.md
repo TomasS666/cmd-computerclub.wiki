@@ -12,9 +12,15 @@ _**Open your system preferences and play around with some. Anything you want to 
 
 Ik ging eens in mijn settings kijken en normaal ken je wel alle permissies die je geeft aan apps etc. Maar ik kwam nu weer op hele andere plekken terecht waarin je dit nog verder kon instellen.
 
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%203/delete-diagnostic-data.png)
+
 Verder wist ik niet dat je animaties aan en uit kunt zetten in Windows. Ook kun je de transparancy van windows compleet uitschakelen.
 
-Ik heb ingesteld dat Windows niet meer notificaties laat zien op mijn lock-screen. In die notificaties kan ook persoonlijke informatie staan. Nu kan niemand die meer zien.
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%203/disable%20animation.png)
+
+Ik heb ingesteld dat Windows niet meer notificaties laat zien op mijn lock-screen. In die notificaties kan ook persoonlijke informatie staan. Nu kan niemand die meer zien. Dat kun je hier doen:
+
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%203/notification-disable-lockscreen.png)
 
 Ik wist dat je een nachtlicht aan kan zetten. Maar ik wist niet dat je dat kan automatiseren. Dus dat de nachtlicht-modus tussen bepaalde tijden aan en uit wordt gezet.
 
