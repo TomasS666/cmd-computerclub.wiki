@@ -75,8 +75,14 @@ Ik heb umatrix, ublock en duckduckgo privacy essentials geïnstalleerd. Umatrix 
 Ook heb ik DuckDuckGo – Privacy Essentials geïnstalleerd. Met deze extensie…:
 
 ### DuckDuckGo - Privacy Essentials
+Hieronder is de search engine van DuckDuckGo te zien. Wat mij opvalt is dat je veel random resultaten krijgt als je een zoekopdracht doet. Dit komt omdat DuckDuckGo niet of weinig aanstuurt op zoekgeschiedenis of andere persoonlijke data maar eigenlijk letterlijk alles ophaalt wat je kunt vinden. Dus ook veel dingen uit bijv. Amerika omdat DuckDuckGo bijvoorbeeld niet zomaar jouw locatie vaststelt. 
+
 ![search engine](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/duckduckgo-extension-search-engine.png)
+
+
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/duckduck-extension-overview.png)
+
+
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/duck-duck-trackers.png)
 ### Ublock
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/block-popups-ublock.png)
