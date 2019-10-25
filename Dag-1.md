@@ -2,7 +2,7 @@
 
 **Assignment 1.0**
 
-Search the person on the web and see what information you can find about that person. Then introduce that person to the group based on the information you find.
+**_Search the person on the web and see what information you can find about that person. Then introduce that person to the group based on the information you find._**
 
 Voor de Online Identity opdracht ging ik kijken naar hoeveel ik kon vinden over Kevin. Dat was nog best schrikbarend. Eigenlijk weet je ook wel dat er veel te vinden is over een persoon, vooral op Social media zoals Facebook, Insta, LinkedIn etc. Maar als je alles op een rij zet naast elkaar, dan is het misschien meer dan je lief is. Ik vond zijn voormalige werkgevers tot jaren geleden, elke plek waar hij naar school ging, zelfs familieleden waarop ik eventueel ook nog op door had kunnen zoeken etc.
 
@@ -10,25 +10,21 @@ Als je alle data op een rij zet, verteld Danny terecht dat je iemand hier op vee
 
 ## **2. Social Media**
 
-We share a large part of our lives on social media. Be careful about the information you share online. Often people share personal information such as tickets, drivers license and passports.  **It&#39;s mostly a matter of realising what the risks are to you.**  The Internet never forgets.
+**We share a large part of our lives on social media. Be careful about the information you share online. Often people share personal information such as tickets, drivers license and passports.  **It&#39;s mostly a matter of realising what the risks are to you.**  The Internet never forgets.**
 
 **Assignment 2.0**
 
-Have a look at what you shared on social media (instagram, twitter, old tumblr accounts?) and do a check-up, anything you want to delete? Did you ever share information you wish you kept private?
+**_Have a look at what you shared on social media (instagram, twitter, old tumblr accounts?) and do a check-up, anything you want to delete? Did you ever share information you wish you kept private?_**
 
 Ja, ik was jaren terug veel actiever op Facebook en als ik terugkijk denk ik dat ik af en toe ook gewoon mijn mond kon houden. Denk aan posts dat ik weer uit was met 20 anderen vrienden. Ja, wie heeft dat niet gedaan, zo werd ik in soortgelijke posts getagd. Het lijkt misschien onschuldig, maar als je profiel openbaar is en je weet waar iemand ongeveer woont en je weet meer van een persoon en je weet waar hij uithangt… Dan hebben inbrekers vrij spel, om maar een voorbeeld te noemen. En daarbuiten staat er gewoon nog wat gênante dingen op Facebook die je was vergeten, maar Facebook niet. Wat als ook als deze potentiele data inzichtelijk wordt voor een potentiele werkgever? Daar wordt je dan terecht of onterecht wel op beoordeelt.
 
 **Assignment 2.1**
 
-Download your data from a social media channel and have a look at it. You can use [My Data Done Right](https://www.mydatadoneright.eu/) a project by [Bits of Freedom](https://www.bitsoffreedom.nl/) to access, remove, correct, or move your data.
+**_Download your data from a social media channel and have a look at it. You can use [My Data Done Right](https://www.mydatadoneright.eu/) a project by [Bits of Freedom](https://www.bitsoffreedom.nl/) to access, remove, correct, or move your data._**
 
 Ik heb mijn data bekeken. Je weet dat dit soort bedrijven jouw data beheren en toch houdt je je er niet altijd mee bezig. Dit zijn wel eye-openers want zodra je alle data naast elkaar ziet liggen schrik je toch. Facebook had zelfs een map met alle facial-recognition samples. Ik heb deze optie gelijk uit kunnen zetten, maar het zal nooit van het web verdwijnen.
 
 Ook waren er pagina&#39;s binnen de data waarin stond vermeld onder wat voor doelgroep het gros van mijn vrienden valt. &quot;starting adult life&quot;. Klinkt misschien wat algemeen, maar als dit de top van de ijsberg is die Facebook met ons deelt, wat zit er dan nog meer verstopt onder water?
-
-
-
-
 
 **Assignment 2.2**
 
