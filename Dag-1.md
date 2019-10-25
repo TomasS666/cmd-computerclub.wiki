@@ -87,9 +87,14 @@ Ook heb ik DuckDuckGo – Privacy Essentials geïnstalleerd. Met deze extensie�
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/umatrix-log.png)
 **Assignment 4.1:**
 
-Try out a different browser then you are currently using. What are the differences? You are probably using chrome or safari. Have you ever tried [Brave](https://brave.com/), [Opera](https://www.opera.com/nl) or [Vivaldi](https://vivaldi.com/)?
+_**Try out a different browser then you are currently using. What are the differences? You are probably using chrome or safari. Have you ever tried [Brave](https://brave.com/), [Opera](https://www.opera.com/nl) or [Vivaldi](https://vivaldi.com/)?**_
 
-Waterfox
+**Waterfox**
+Waterfox is een browser die wat meer gericht zou zijn op de gebruikers. Vervallen functionaliteit van Firefox kan hierin nog worden gebruikt. 
+
+De makers van Waterfox beweren beperkte gebruikersdata op te halen. Ze halen alleen de OS en browser versie op zodat ze de gebruiker kunnen voorzien van updates. 
+
+Het lijkt aantrekkelijk en het is open-source. De broncode staat gewoon op Github.
 
 **Assignment 4.2:**
 
