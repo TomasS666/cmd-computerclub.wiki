@@ -1,8 +1,3 @@
-
-#
-
-# Dag 3
-
 - Automate everything you possible can.
 - Search instead of navigate.
 - Find keyboard shortcuts for commonly used actions.
