@@ -50,23 +50,41 @@ _**Have a look at some of the chat services you are using. Do they use end-to-en
 Ik heb Kik gebruikt en Between. Beide gratis
 
 Between en Kik zijn beter dan Whatsapp, maar nog steeds gratis en na het scannen van de privacy statements blijft 
-het er toch bij dat ze hoe dan ook iets van data van je verzamelen. 
+het er toch bij dat ze hoe dan ook iets van data van je verzamelen.
+
+
+
+
+![Between logo](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/logo_mint_2x.png)
+
+Between. (n.d.). Between - Best App for Couples [Photograph]. Retrieved from https://between.us/
 
 ![Kik logo](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/kik_logo_green.svg)
 
 **Bron:** Kik. (n.d.). Kik [Photograph]. Retrieved from https://www.kik.com/
 ## **4. Browsers**
 
-While surfing the web you are bombarded with ads. Those are annoying but websites also install cookies and use trackers to follow you around websites. Browser extensions will block these sites.
+_**While surfing the web you are bombarded with ads. Those are annoying but websites also install cookies and use trackers to follow you around websites. Browser extensions will block these sites.**_
 
 **Assignment 4.0:**
 
-Install a couple of _privacy-focused_ extensions and add-ons. [Privacytools.io](https://www.privacytools.io/browsers/) and the [Bits of Freedom Toolbox](https://toolbox.bitsoffreedom.nl/overzicht/categorie/add-ons/) are good lists of extensions to start with.
+_**Install a couple of _privacy-focused_ extensions and add-ons. [Privacytools.io](https://www.privacytools.io/browsers/) and the [Bits of Freedom Toolbox](https://toolbox.bitsoffreedom.nl/overzicht/categorie/add-ons/) are good lists of extensions to start with.**_
 
 Ik heb umatrix, ublock en duckduckgo privacy essentials geïnstalleerd. Umatrix houdt alle scripts in de gaten en is vooral bedoeld om ook cross-browser scripts in te zien zodat je handmatig per script alles kan uitschakelen of inschakelen. Het is een interessante extensie, maar je moet wel een beetje thuis zijn op het web om te snappen wat je precies doet en wat je allemaal kan doen met de extensie.
 
 Ook heb ik DuckDuckGo – Privacy Essentials geïnstalleerd. Met deze extensie…:
 
+### DuckDuckGo - Privacy Essentials
+![search engine](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/duckduckgo-extension-search-engine.png)
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/duckduck-extension-overview.png)
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/duck-duck-trackers.png)
+### Ublock
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/block-popups-ublock.png)
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/ublock-log.png)
+### HTTPS Everywhere
+### uMatrix
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/umatrix.png)
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/umatrix-log.png)
 **Assignment 4.1:**
 
 Try out a different browser then you are currently using. What are the differences? You are probably using chrome or safari. Have you ever tried [Brave](https://brave.com/), [Opera](https://www.opera.com/nl) or [Vivaldi](https://vivaldi.com/)?
