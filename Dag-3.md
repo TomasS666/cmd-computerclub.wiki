@@ -113,4 +113,12 @@ Powertools. (n.d.). Usage [Photograph]. Retrieved from https://github.com/micros
 ****Automate everything****
 **Listen to [this Syntax.fm](https://syntax.fm/show/181/hasty-treat-automating-stuff) podcast episode about automating stuff. Did you get any more ideas? You can also watch the [hackertools MIT](https://hacker-tools.github.io/os-customization/) video&#39;s about OS customization. Any advanced things you would like to try?**
 
-Ik heb ernaar geluisterd en ik vind het zeker interessant. Ik heb geen Mac dus ik kan geen Alfred draaien. Daarom heb ik een alternatief gevonden die ik een tijdje ga uitproberen. Namelijk **Wox**.
+Ik heb ernaar geluisterd en ik vind het zeker interessant. Ik heb geen Mac dus ik kan geen Alfred draaien. Daarom heb ik een alternatief gevonden die ik een tijdje ga uitproberen. Namelijk **Wox**. 
+
+En ja, het werkt en ik vind het eigenlijk best wel chill. Maar wat het allemaal nog meer te bieden heeft moet ik nog achter komen.
+
+Wox is open-source, hier is de Github pagina: [https://github.com/Wox-launcher](https://github.com/Wox-launcher).
+Waar je mee "betaald" is voor mij tot zover nog onduidelijk. Er is veel documentatie te vinden over Wox, maar een privacystatement of iets over het gebruik van data is lastig te vinden. Dat vind ik eigenlijk best jammer omdat ik nu niet zo goed weet wat er allemaal onder water mogelijk kan gebeuren. Daarom ben ik ook geneigd het programma er snel weer af te halen nadat ik het even heb geprobeerd zodat ik eerst even verder uit kan zoeken hoe dat nou zit mijn mijn privacy.
+
+Hieronder een afbeelding waarin ik d.m.v. alt + space het wox venster open. 
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%204/wox.png)
