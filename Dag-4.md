@@ -77,8 +77,11 @@ Set your devices to [auto-lock](https://macpaw.com/how-to/lock-mac-screen) and e
 **Assignment 3.1**
 
 _**Download a couple of [Security Tools](https://objective-see.com/products.html) and try them out!**_
+'
+Ik ben altijd een beetje sceptisch over security tools, virus en malwarescanners. Ze doen voor mijn gevoel vaker kwaad dan goed. Daarom vind ik het lastig om een juiste tool te vinden die ik wel zo nu en dan kan inschakelen. Malwarebytes werd aangeraden in de les en die heb ik ooit ook eerder gebruikt en aangeraden gekregen door iemand die al jaren in de IT zit. Daarop is mijn vertrouwen gebaseerd en daarom heb ik deze tool opnieuw geïnstalleerd. Ik heb een scan gedraaid en het lijkt erop dat alles netjes schoon is alhoewel je het nooit helemaal zeker weet. 
 
 ![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%204/Malwarebytes.png)
+
 **Assignment 3.2**
 
 Read about Smartphone and Tablet security on [Watch Your Hack](https://laatjeniethackmaken.nl/#telefoon-en-tablet) and apply those steps to your device. (from &#39;encryption&#39; to &#39;backup&#39;.)
