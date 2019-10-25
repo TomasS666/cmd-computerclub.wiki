@@ -75,8 +75,11 @@ There are a lot of &#39;hidden&#39; and &#39;secret&#39; settings that can only 
 
 **Assignment 2.2**
 
-Have a look at your keyboard and trackpad settings. What can you customize? Can you remap keys on your keyboard?
+_**Have a look at your keyboard and trackpad settings. What can you customize? Can you remap keys on your keyboard?**_
+
 Remapping van toetsen is niet direct mogelijk op Windows zonder externe tool. Ik heb wel tools van Toxic inbegrepen bij mijn OS. Hier kan ik wel cosmetische opties tot in detail instellen zoals de kleuren van mijn toetsenbord. Zo kan ik het toetsenbord eigenlijk per key zelfs een eigen kleur geven, de helderheid veranderen en verschillende profielen instellen zodat je kunt switchen tussen bijvoorbeeld een game mode en werk mode etc.
+
+Wel heeft Microsoft een tool die je kunt downloaden voor remapping. Maar toen ik die had gedownload kwam ik erachter dat het alleen compatibel is voor extern aangesloten muizen en keyboards. Ik wil mij nog wel verdiepen in het remappen van toetsen vanuit het ergonomische perspectief. Ik zal de rest van mijn leven veel tijd besteden achter een laptop of pc. Dan kan ik beter nu investeren in een goede muis, misschien wel een speciale computerbril en in het ondernemen van dit soort stappen.
 
 **Assignment 2.3**
 
