@@ -96,6 +96,10 @@ You probably don&#39;t want to manually drag windows. You can use a [window mana
 
 Je kunt met Windows zelf al gemakkelijk windows naast elkaar zetten of onder elkaar. Met de Windows toets + de arrow keys krijg je die mogelijkheden.
 
+Hieronder een voorbeeld van hoe je zelf een lay-out kunt kiezen met FancyZones.
+
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%204/fancy.png)
+
 **Assignment 3.1**
 
 Have a look at [MacMenuBar](https://macmenubar.com/). Any handy utilities our applications you want to install? You can look at [Powertoys](https://github.com/microsoft/PowerToys) for Windows.
