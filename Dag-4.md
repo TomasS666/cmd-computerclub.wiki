@@ -12,6 +12,8 @@ Voor deze opdracht heb ik mijn oude laptop uit de lijst van devices gehaald. Ik 
 
 Verder is alles oké volgens Google. Mijn wachtwoorden zijn secure en veilig genoeg en Google beweert dat mijn gegevens niet op straat liggen.
 
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%204/Securitycheck-google.png)
+
 **Assignment 1.1**
 
 Can you spot fishing? Do the [Phishing Quiz](https://phishingquiz.withgoogle.com/)!
@@ -30,11 +32,13 @@ Ik heb bij meerdere emailproviders het automatisch binnenhalen van afbeeldingen 
 
 Have a look at some of your photos on your computer or smartphone. Do any of them contain [exif](https://laatjeniethackmaken.nl/#let-op-locatiegegevens-in-fotos)[ data](https://laatjeniethackmaken.nl/#let-op-locatiegegevens-in-fotos)?
 
-Ik heb gekeken naar afbeeldingen op mijn telefoon en dezelfde afbeeldingen op mijn laptop om erachter te komen wat voor exif data de afbeeldingen allemaal bevatten
+Ik heb gekeken naar afbeeldingen op mijn telefoon en dezelfde afbeeldingen op mijn laptop om erachter te komen wat voor exif data de afbeeldingen allemaal bevatten. Locatie is daar gelukkig geen van. Wel verder echt tot in detail informatie over het toestel en de foto zelf. Toch meer dan dat ik had gedacht eigenlijk.
 
 **Assignment 1.4**
 
 [Generate virtual online IDs](https://www.theverge.com/2019/6/19/18691401/virtual-id-random-security-protection-email-phone-credit-cards-how-to-generate) such as temporary mail adresses or credit card numbers.
+
+Ik heb vooral gekeken naar email.
 
 **Assignment 1.5**
 
@@ -48,7 +52,13 @@ A password manager stores all of your passwords in a digital vault and secures t
 
 **Assignment 2.0**
 
-[Monitor](https://monitor.firefox.com/) if a database has been breached and if your credentials might be stolen.
+_**[Monitor](https://monitor.firefox.com/) if a database has been breached and if your credentials might be stolen.**_
+
+Hieronder het resultaat. Gelukkig maar. Dat sluit natuurlijk nooit helemaal uit of mijn mail en gegevens wel of niet zijn gelekt, maar ze zijn in elk geval niet gelekt uit de meest bekende datalekken.
+
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%204/geendatalek-firefoxemailcheck.png)
+
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%204/password-check-google.png)
 
 **Assignment 2.1**
 
@@ -58,19 +68,23 @@ Read about [data breaches](https://datadetoxkit.org/en/security/breach) on the D
 
 Download a [password manager](https://laatjeniethackmaken.nl/#password-managers) and try it out! You can also store keys, serial numbers etc. in a password manager. Not only passwords!
 
+Ik heb voorheen lastpass gebruikt op werk. Na een tijd zijn we overgestapt op 1password omdat het prettiger werkte. Vooral omdat mijn werkgever kan bepalen wie bij welke wachtwoorden kan. Voor mij is het fijn omdat ik zo gemakkelijk overal bij kan. 
+
+In 1pass kun je zelfs FTP / SFTP gegevens opgslaan etc. Prettig om mee te werken en iedereen heeft zijn eigen private master password als extra beveiliging. Dat wachtwoord weet mijn werkgever ook niet, hij kan het alleen voor mij resetten.
+
 **Assignment 2.3**
 
 Have a look at your online accounts of service you use often and see if they support [two-factor authentication](https://laatjeniethackmaken.nl/#tweestapsverificatie) (2fa) and enable it.
+
+Ja, Github heeft het maar daar wil ik even mee wachten nog. Bij Google heb ik het nu wel ingeschakeld.
+
+
 
 **Assignment 2.4**
 
 What does a [security key](https://www.yubico.com/) do? [Read more about security keys here](https://paulstamatiou.com/getting-started-with-security-keys/).
 
 ## 3. Devices
-
-**Assignment 3.0**
-
-Set your devices to [auto-lock](https://macpaw.com/how-to/lock-mac-screen) and enable a [lock screen message](https://www.macrumors.com/how-to/set-a-custom-mac-lock-screen-message/).
 
 **Assignment 3.1**
 
@@ -83,3 +97,5 @@ Ik ben altijd een beetje sceptisch over security tools, virus en malwarescanners
 **Assignment 3.2**
 
 Read about Smartphone and Tablet security on [Watch Your Hack](https://laatjeniethackmaken.nl/#telefoon-en-tablet) and apply those steps to your device. (from &#39;encryption&#39; to &#39;backup&#39;.)
+
+Gelukkig voldoe ik al aan alle genoemde tips. Het enige wat ik niet genoeg doe is het maken van een back-up. En dat ik dat moet doen heb ik op de harde manier geleerd wanneer ik mijn toestel moest laten repareren, er zelf niet meer in kwam en vervolgens een half jaar aan video materiaal kwijt was. Stom, eigen schuld. Daarom doe ik dat tegenwoordig eens in de maand. 
