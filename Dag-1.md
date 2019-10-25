@@ -28,13 +28,16 @@ Ook waren er pagina&#39;s binnen de data waarin stond vermeld onder wat voor doe
 
 **Assignment 2.2**
 
-Most services store all your activity to make those services &#39;more useful for you&#39;. Have a look at the [Google MyActivity page](https://myactivity.google.com/myactivity) and the [Google Maps Timeline](https://www.google.com/maps/timeline?pb). Feel weird yet? You can choose to [automatically delete your](https://www.youtube.com/watch?v=Ut0xfrp1-rI) activity (such as youTube history).
+_**Most services store all your activity to make those services &#39;more useful for you&#39;. Have a look at the [Google MyActivity page](https://myactivity.google.com/myactivity) and the [Google Maps Timeline](https://www.google.com/maps/timeline?pb). Feel weird yet? You can choose to [automatically delete your](https://www.youtube.com/watch?v=Ut0xfrp1-rI) activity (such as youTube history).**_
 
 Ik heb gekeken naar myactivity en ook dat is best heftig. Het gaat veel verder dan alleen je geschiedenis. Er wordt ook helemaal beschreven waar je een keer op google maps keek en in welke regio etc.
 
 De google maps time line viel mee. Ik heb het bij anderen bekeken en dat was wel schokkend. Je kon precies de route naar werk, naar de supermarkt en terug naar huis inzien op een bepaalde datum. Ook alle hotels, winkels, horeca gelegenheden stonden geregistreerd.
 
 Bij mij was er eigenlijk niets te zien, wat wel gek ik. Ik gebruik Google Maps weleens, maar niet heel vaak. Als ik het gebruik zet ik mijn gps aan en zodra ik op mijn bestemming aankom zet ik mijn gps weer uit. Dan zou je verwachten dat ze dat soort momenten ook vastleggen, maar dat lijkt niet zo. Ik heb ook op mijn andere Google account gekeken maar daar gebeurde precies hetzelfde.
+
+
+![Google Empty Timeline](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/google-no-activity-timeline.png)
 
 ## **3. Communication**
 
