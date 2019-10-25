@@ -8,7 +8,7 @@ It&#39;s beneficial to be proficient with your tools: it&#39;ll save you a lot o
 
 **Assignment 1.0**
 
-Open your system preferences and play around with some. Anything you want to customize? You might want to tweak your dock or have a look at some accessibility settings.
+_**Open your system preferences and play around with some. Anything you want to customize? You might want to tweak your dock or have a look at some accessibility settings.**_
 
 Ik ging eens in mijn settings kijken en normaal ken je wel alle permissies die je geeft aan apps etc. Maar ik kwam nu weer op hele andere plekken terecht waarin je dit nog verder kon instellen.
 
@@ -18,9 +18,11 @@ Ik heb ingesteld dat Windows niet meer notificaties laat zien op mijn lock-scree
 
 Ik wist dat je een nachtlicht aan kan zetten. Maar ik wist niet dat je dat kan automatiseren. Dus dat de nachtlicht-modus tussen bepaalde tijden aan en uit wordt gezet.
 
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%203/nighttime-timer.png)
+
 **Assignment 1.1**
 
-You spend quite some time in finder. You can customize how items get viewed. Play around with the settings.
+_**You spend quite some time in finder. You can customize how items get viewed. Play around with the settings.**_
 
 Je kunt in Windows dus ook een preview kolom openen wat best handig kan zijn. Wat ik nog veel handiger vind is dat je ook standaard een kolom kan openen aan de rechterkant van je explorer die alle details weergeeft van geselecteerde files.
 
@@ -31,7 +33,7 @@ Verder kun je bij explorer \&gt; view een layout instellen. Je kunt bijvoorbeeld
 You can also customize your dock (taskbar). Change icons, change the size, [auto-hide](http://osxdaily.com/2010/12/10/hide-and-show-the-dock/) it, put [whitespace between items](https://www.macrumors.com/how-to/group-app-icons-macos-dock/).
 
 Je kunt best veel dingen doen met je taskbar op Windows, zo kun je de labels aan en uit zetten voor alle geopende apps. (Ik weet niet waarom je dit zou willen, ik vind het verschrikkelijk). Verder kun aanpassen waar je taskbar staat. Je kunt deze locken op een positie of je kan hem unlocken zodat je ten alle tijden je taskbar kunt slepen naar een positie die jij wilt. Het is handig om te weten dat dit kan, maar ik houdt het liever zoals ik het nu gewend ben.
-
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%203/lock-taskbar.png)
 
 
 **Assignment 1.3**
@@ -40,11 +42,15 @@ Have a look at [automator](https://support.apple.com/guide/automator/welcome/mac
 
 Ik heb autohotkey gebruikt om een script te schrijven wat een geselecteerd bestand opent in Visual Studio Code. Op het moment dat ik een bestand selecteer hoef ik alleen maar Ctrl + O te gebruiken om het bestand te openen in VS Code. Dat is best wel handig. Normaal gesproken gebruikte ik hier andere shortcuts voor, maar nu gaat het nog sneller. Ik wil even uitzoeken of ik ook misschien de huidige map waarin ik mij bevind kan openen in VS Code.
 
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%202/Inkedopen-vs-code_LI.jpg)
+
 **Assignment 1.4**
 
-You can also try out [IFTTT](https://ifttt.com/) to automate between multiple devices (phone and macbook).
+_**You can also try out [IFTTT](https://ifttt.com/) to automate between multiple devices (phone and macbook).**_
 
-Ik heb IFTT even toegang gegeven tot mijn Spotify account. Ik luister naar zoveel muziek dat ik af en toe heel toffe nummers gewoon kwijtraak in mijn grote verzameling. Handmatig maak ik natuurlijk wel random playlists aan, maar veel goede nummers glippen hier tussendoor. Zonde. Daarom heb ik ingesteld dat IFTT mijn nieuwe nummers automatisch toevoegd aan een playlist die ervoor zorgt dat ikl
+Ik heb IFTT even toegang gegeven tot mijn Spotify account. Ik luister naar zoveel muziek dat ik af en toe heel toffe nummers gewoon kwijtraak in mijn grote verzameling. Handmatig maak ik natuurlijk wel random playlists aan, maar veel goede nummers glippen hier tussendoor. Zonde. Daarom heb ik ingesteld dat IFTT mijn nieuwe nummers automatisch toevoegt aan een playlist. Gedurende een maand wordt deze playlist aangevuld met nieuwe nummers die ik toevoeg. Als er een nieuwe maand begint wordt er een nieuwe playlist aangemaakt met als titel de datum.
+
+
 
 ## 2. Hidden OS settings
 
