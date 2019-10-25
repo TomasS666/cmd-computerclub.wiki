@@ -1,0 +1,101 @@
+
+#
+
+# Dag 3
+
+- Automate everything you possible can.
+- Search instead of navigate.
+- Find keyboard shortcuts for commonly used actions.
+
+## 1. System Settings
+
+It&#39;s beneficial to be proficient with your tools: it&#39;ll save you a lot of time and make you feel more comfortable behind your MacBook. It&#39;s the same with driving, at some point you can control the car almost _automatically_ so you can _focus on the traffic_.
+
+**Assignment 1.0**
+
+Open your system preferences and play around with some. Anything you want to customize? You might want to tweak your dock or have a look at some accessibility settings.
+
+Ik ging eens in mijn settings kijken en normaal ken je wel alle permissies die je geeft aan apps etc. Maar ik kwam nu weer op hele andere plekken terecht waarin je dit nog verder kon instellen.
+
+Verder wist ik niet dat je animaties aan en uit kunt zetten in Windows. Ook kun je de transparancy van windows compleet uitschakelen.
+
+Ik heb ingesteld dat Windows niet meer notificaties laat zien op mijn lock-screen. In die notificaties kan ook persoonlijke informatie staan. Nu kan niemand die meer zien.
+
+Ik wist dat je een nachtlicht aan kan zetten. Maar ik wist niet dat je dat kan automatiseren. Dus dat de nachtlicht-modus tussen bepaalde tijden aan en uit wordt gezet.
+
+**Assignment 1.1**
+
+You spend quite some time in finder. You can customize how items get viewed. Play around with the settings.
+
+Je kunt in Windows dus ook een preview kolom openen wat best handig kan zijn. Wat ik nog veel handiger vind is dat je ook standaard een kolom kan openen aan de rechterkant van je explorer die alle details weergeeft van geselecteerde files.
+
+Verder kun je bij explorer \&gt; view een layout instellen. Je kunt bijvoorbeeld alle content in lijstvorm krijgen, of in tiles en groot of klein. Ook kun je aanvinken dat bestandsextensies altijd zichtbaar zijn. Dit heb ik altijd aanstaan omdat ik dat prettig vind. En je kunt &quot;hidden files&quot; showen. Met die optie zie je ook de dot-files verschijnen.
+
+**Assignment 1.2**
+
+You can also customize your dock (taskbar). Change icons, change the size, [auto-hide](http://osxdaily.com/2010/12/10/hide-and-show-the-dock/) it, put [whitespace between items](https://www.macrumors.com/how-to/group-app-icons-macos-dock/).
+
+Je kunt best veel dingen doen met je taskbar op Windows, zo kun je de labels aan en uit zetten voor alle geopende apps. (Ik weet niet waarom je dit zou willen, ik vind het verschrikkelijk). Verder kun aanpassen waar je taskbar staat. Je kunt deze locken op een positie of je kan hem unlocken zodat je ten alle tijden je taskbar kunt slepen naar een positie die jij wilt. Het is handig om te weten dat dit kan, maar ik houdt het liever zoals ik het nu gewend ben.
+
+
+
+**Assignment 1.3**
+
+Have a look at [automator](https://support.apple.com/guide/automator/welcome/mac). Any repetitive tasks you can automate? You might also want to take a look at [Siri shortcuts](https://shortcutsgallery.com/siri-shortcuts/).
+
+Ik heb autohotkey gebruikt om een script te schrijven wat een geselecteerd bestand opent in Visual Studio Code. Op het moment dat ik een bestand selecteer hoef ik alleen maar Ctrl + O te gebruiken om het bestand te openen in VS Code. Dat is best wel handig. Normaal gesproken gebruikte ik hier andere shortcuts voor, maar nu gaat het nog sneller. Ik wil even uitzoeken of ik ook misschien de huidige map waarin ik mij bevind kan openen in VS Code.
+
+**Assignment 1.4**
+
+You can also try out [IFTTT](https://ifttt.com/) to automate between multiple devices (phone and macbook).
+
+Ik heb IFTT even toegang gegeven tot mijn Spotify account. Ik luister naar zoveel muziek dat ik af en toe heel toffe nummers gewoon kwijtraak in mijn grote verzameling. Handmatig maak ik natuurlijk wel random playlists aan, maar veel goede nummers glippen hier tussendoor. Zonde. Daarom heb ik ingesteld dat IFTT mijn nieuwe nummers automatisch toevoegd aan een playlist die ervoor zorgt dat ikl
+
+## 2. Hidden OS settings
+
+**Assignment 2.0**
+
+There are a lot of &#39;hidden&#39; and &#39;secret&#39; settings that can only be enabled trough the command line. [Snazzylabs ](https://www.youtube.com/user/ThatSnazzyiPhoneGuy/videos)has some video&#39;s about them. Have a look at some of his video&#39;s and see if you can enable any additional settings.
+
+**Nerd Alert!**
+
+**Optional assignment** : _Have a look at what  __.dotfiles__  are and try to create your own  __.macos__  executable to set-up your computer._
+
+#### Keyboard remapping
+
+- Caps locks to ctrl
+- Key repeat
+- Trackpad gestures
+- MacOS touchbar
+- Keyboard shortcuts in applications
+
+**Assignment 2.2**
+
+Have a look at your keyboard and trackpad settings. What can you customize? Can you remap keys on your keyboard?
+
+
+
+**Assignment 2.3**
+
+Have a look at some common OS shortcuts, write down some your frequently use. Any new ones you did now of?
+
+## 3. Utilities
+
+You can extend the capabilities of your OS by installing applications, menu bar items and utilities.
+
+**Assignment 3.0**
+
+You probably don&#39;t want to manually drag windows. You can use a [window manager](https://en.wikipedia.org/wiki/Window_manager) for that. Find one, install it and try it out!
+
+Je kunt met Windows zelf al gemakkelijk windows naast elkaar zetten of onder elkaar. Met de Windows toets + de arrow keys krijg je die mogelijkheden.
+
+**Assignment 3.1**
+
+Have a look at [MacMenuBar](https://macmenubar.com/). Any handy utilities our applications you want to install? You can look at [Powertoys](https://github.com/microsoft/PowerToys) for Windows.
+
+Ik heb Powertoys geïnstalleerd en ik heb de FancyZones geprobeerd wat daar onderdeel van is. Met FancyZones kun je zelf lay-outs instellen
+
+## IMO (1:00h)
+
+**Automate everything**
+Listen to [this Syntax.fm](https://syntax.fm/show/181/hasty-treat-automating-stuff) podcast episode about automating stuff. Did you get any more ideas? You can also watch the [hackertools MIT](https://hacker-tools.github.io/os-customization/) video&#39;s about OS customization. Any advanced things you would like to try?
