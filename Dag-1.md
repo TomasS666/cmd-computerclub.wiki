@@ -94,11 +94,20 @@ Waterfox is een browser die wat meer gericht zou zijn op de gebruikers. Vervalle
 
 De makers van Waterfox beweren beperkte gebruikersdata op te halen. Ze halen alleen de OS en browser versie op zodat ze de gebruiker kunnen voorzien van updates. 
 
-Het lijkt aantrekkelijk en het is open-source. De broncode staat gewoon op Github.
+Het lijkt aantrekkelijk en het is open-source. [De broncode staat gewoon op Github](https://github.com/MrAlex94/Waterfox).
+Maar goed, ik weet niet wat er allemaal precies onder water gebeurt.
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/waterfox.png)
+
+** Wat is er anders aan deze browser qua functies? **
+Niet zoveel eigenlijk, het lijkt een ordinaire browser waarin je ook gewoon developer-tools hebt zitten. Alleen kun je binnen deze browser ook oude Firefox extensies gebruiken. Of dat veilig is? Dat is dan meer aan de gebruiker zelf.
 
 **Assignment 4.2:**
 
-Make a diagram on how you think the internet works. Show after you enter a url in the address bar of a web browser, what happens?
+_**Make a diagram on how you think the internet works. Show after you enter a url in the address bar of a web browser, what happens?**_
+
+
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/how-the-internet-works.jpeg)
+
 
 ## **5. Virtual Private Networks**
 
@@ -108,8 +117,19 @@ As soon as you connect to a public WiFi network, a VPN builds a digital tunnel f
 
 **Assignment 5.0**
 
-Get a piece of paper and in duo&#39;s try to explain a VPN in your own words. Research online, have a look at different services and write it down.
+Wij denken dat er eerst een request is van een client. De gebruiker typt een url in en stuurt een request. 
+Dit gaat eerst via de modem naar de router en vanuit de router gaat het naar je internet service provider.
+
+De request gaat naar de Domain Name System. Daarin wordt het webadres omgezet in het bijbehorende IP. Die wordt teruggestuurd naar de client. Dan gaat er weer een request naar de server met het IP addres en daar wordt er een html file of iets anders terug gestuurd als response en die kan jouw browser weer renderen.
+
+_**Get a piece of paper and in duo&#39;s try to explain a VPN in your own words. Research online, have a look at different services and write it down.**_
+
+Ik denk dat een tussenpartij is waar jouw internetverkeer doorheen loopt zodat je niet of moeilijk te herleiden bent.
 
 **Assignment 5.1**
 
-Look at the diagram of _4.1_ where does the VPN fit in?
+_**Look at the diagram of _4.1_ where does the VPN fit in?**_
+
+Waarschijnlijk tussen de modem en de ISP
+
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%201/vpn.jpeg)
