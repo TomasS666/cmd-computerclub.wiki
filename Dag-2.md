@@ -1,7 +1,3 @@
-# Dag 2
-
-#
-
 ## 1. Hardware
 
 Computer hardware includes the physical, tangible parts or components of a computer.
@@ -19,17 +15,30 @@ Examples:
 
 [Here&#39;s a picture](https://en.wikipedia.org/wiki/Computer_hardware#/media/File:Computer_from_inside_018.jpg) of a Desktop computer, and [here&#39;s a picture](https://d3nevzfk7ii3be.cloudfront.net/igi/EiBtjodFPtFPQFej.huge) of a MacBook. Look at it and try to annotate all the different parts that make up the computer.
 
+Het was niet helemaal eerlijk. Kevin die in ons groepje zat wist meer af van het bouwen van computers. Gelukkig legde hij nog wel even uit hoe het precies zat.
+
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%202/WhatsApp%20Image%202019-10-22%20at%2015.02.40%20(1).jpeg)
+
 **Assignment 1.1**
 
-Can you do the same thing for a [Smartphone](https://d3nevzfk7ii3be.cloudfront.net/igi/tIgkXCrIKpMsVGse.huge)? Do parts get different names?
+_**Can you do the same thing for a [Smartphone](https://d3nevzfk7ii3be.cloudfront.net/igi/tIgkXCrIKpMsVGse.huge)? Do parts get different names?**_
+
+De telefoon vonden wij wat lastiger. Er zijn ook een aantal onderdelen niet zichtbaar omdat deze achter de accu zitten.
+
+Dit is wat wij dachten na wat zoekwerk.
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%202/WhatsApp%20Image%202019-10-22%20at%2015.02.40.jpeg)
 
 **Assignment 1.2**
 
-Localize your devices, have a look at [find my iPhone](https://www.apple.com/icloud/find-my/). Any old devices that show up? Also, jot down your serial number!
+_**Localize your devices, have a look at [find my iPhone](https://www.apple.com/icloud/find-my/). Any old devices that show up? Also, jot down your serial number!**_
+
+Ik heb een Huawei. Ik heb het serienummer opgeschreven en deze staat ook op de case die ik nog thuis heb liggen en op mijn garantiepapieren die ik netjes heb bewaart.
 
 **Assignment 1.3**
 
-[Change your device names](https://datadetoxkit.org/en/privacy/essentials#step-1). Make it something less personally identifying. Mijn device namen bevatten mijn naam niet. Daarom verander ik de namen nu niet. Voor mijn laptop zou ik zelf zelfs moeten kijken wat mijn naam precies is. Dus als ik mij zelf al lastig kan identificeren, dan wordt dat voor iemand misschien ook iets lastiger.
+_**[Change your device names](https://datadetoxkit.org/en/privacy/essentials#step-1). Make it something less personally identifying. **_
+
+Mijn device namen bevatten mijn naam niet. Daarom verander ik de namen nu niet. Voor mijn laptop zou ik zelf zelfs moeten kijken wat mijn naam precies is. Dus als ik mij zelf al lastig kan identificeren, dan wordt dat voor iemand misschien ook iets lastiger.
 
 ## 2. Software
 
@@ -41,13 +50,17 @@ Software that uses the computer system to perform special functions or provide e
 
 **Assignment 2.0**
 
-[Declutter unwanted apps](https://datadetoxkit.org/en/privacy/appcleanse). Get rid of those random apps on your phone that you never use.
+_**[Declutter unwanted apps](https://datadetoxkit.org/en/privacy/appcleanse). Get rid of those random apps on your phone that you never use.**_
 
 Ik heb Facebook eraf gehaald, maar eigenlijk omdat ik die juist te vaak gebruik. Ik heb nog niet cold-turkey afscheid genomen van mijn Facebook account, maar wel van de app op mijn telefoon.
 
+Verder had ik al een hele hoop opgeschoond. 
+
 **Assignment 2.1**
 
-Update your applications! Make sure you are running the latest versions and auto-update your programs.
+_**Update your applications! Make sure you are running the latest versions and auto-update your programs.**_
+
+Ik heb alle Adobe programma's geupdate en mijn videokaart driver. Dat was wel nodig.
 
 ### Operating System
 
@@ -57,25 +70,26 @@ An operating system (OS) is system software that manages computer hardware, soft
 
 Update to the latest version of your operating system. (you probably want to do this @ home)
 
-**Assignment 2.3**
-
-You can also play around with [Boot Camp](https://support.apple.com/boot-camp) to run Windows on your MacBook. How does that work?
+Dit heb ik al gedaan. Ik ben helemaal up-to-date gelukkig.
 
 **Assignment 2.4**
 
-Sometimes your OS or programs misbehave. Programs won&#39;t load and you get the famous macOS beach ball. Often you want to know why that happened. This is called Machine Introspection. What are some of the tools you could use?
+_**Sometimes your OS or programs misbehave. Programs won&#39;t load and you get the famous macOS beach ball. Often you want to know why that happened. This is called Machine Introspection. What are some of the tools you could use?**_
 
-**Nerd Alert!**
+Als er iets mis gaat op je Windows machine kun je je taakbeheer openen. Daarin kun je zien of een proces vastloopt of niet. Vaak krijg je ook automatisch een melding dat je een diagnostische analyse kunt loslaten.
 
-**Optional assignment** : \*Install virtualbox (open-source) and try another operating system such as [Manjaro](https://manjaro.org/), [Elementary](https://elementary.io/) or any other [privacy-focused OS.](https://www.privacytools.io/operating-systems/)
+Om een stap verder te gaan kun je ook logbestanden vinden van programma's. Alleen moet je wel even uitzoeken waar je deze kunt vinden. 
 
 ### Open Source
 
-Open source software is software where the source code of that program is public.
+_**Open source software is software where the source code of that program is public.**_
 
 **Assignment 2.5**
 
-Find and [open-source alternative](https://toolbox.bitsoffreedom.nl/playlist/essentieel/6/) for a piece of software you are using. Photoshop alternative? Twitter alternative?
+_**Find and [open-source alternative](https://toolbox.bitsoffreedom.nl/playlist/essentieel/6/) for a piece of software you are using. Photoshop alternative? Twitter alternative?**_
+
+Ik hrb 
+
 
 **Assignment 2.6**
 
@@ -87,15 +101,16 @@ Operating system use either a command-line interface (CLI) or graphical user int
 
 **Assignment 2.7**
 
-Try out some commands! Make a folder, rename something or create a new text file.
+_**Try out some commands! Make a folder, rename something or create a new text file.**_
+Ik heb een aantal commando's uitgeprobeerd in de Command Prompt. Zo heb ik dir gebruikt om te kijken wat er allemaal in een map staat bijvoorbeeld shutdown om je laptop uit te laten zetten. Shutdown kun je ook een flag meegeven waarin je aangeeft hoelang het duur voordat je laptop of pc wordt afgesloten. 
 
 ## 3. Backups
 
 Any data you own that you haven&#39;t backed up is data that could be gone at any moment, forever. When your laptop gets stolen, is everything lost?
 
-**Assignment 3.0**
+_****Assignment 3.0****_
 
-Backup your files! Pick a [cloud service provider](https://www.transip.nl/stack/) and port over your important files onto that service.
+_**Backup your files! Pick a [cloud service provider](https://www.transip.nl/stack/) and port over your important files onto that service.**_
 
 Ik heb weinig discipline als het gaat om het maken van backups. Ik weet dat ik er een gewoonte van moet maken. Soms houd ik het een tijd lang vol, maar dan doe ik het weer te onregelmatig.
 
@@ -105,19 +120,9 @@ OneDrive heeft ook automatisch een map in explorer waarin je bestanden en mappen
 
 Nu wil ik nog proberen dit te automatiseren. Dat zou wel moeten kunnen.
 
-**Assignment 3.1**
-
-Encrypt your hard-drive with [FileVault](https://support.apple.com/en-us/HT204837) on MacOS. It enables full-disk encryption.
-
-….
-
-**Assignment 3.2**
-
-Set-up [time machine](https://support.apple.com/en-us/HT201250) on your MacBook. It&#39;s handy if you bring an external hard-drive to class.
-
 ## IMO (1:00h)
 
-**Right to Repair**
-Watch [this video of Louis Rossman about Apple Batteries](https://www.youtube.com/watch?v=GlvlgmjMi98) and read about [the right to repair](https://www.ifixit.com/Right-to-Repair/Intro). Now that you know a bit more about hardware, what&#39;s your opinion on this &#39;movement&#39;?
+_****Right to Repair****_
+_**Watch [this video of Louis Rossman about Apple Batteries](https://www.youtube.com/watch?v=GlvlgmjMi98) and read about [the right to repair](https://www.ifixit.com/Right-to-Repair/Intro). Now that you know a bit more about hardware, what&#39;s your opinion on this &#39;movement&#39;?**_
 
 Ik ben het volledig eens met de spreker. Dit soort praktijken zijn niet nieuw bij Apple soortgelijke bedrijven. Apple metselt alles dicht en waar jij of een zelfstandig reparateur nog de mogelijkheid hebben om iets te vervangen of te repareren wordt je voorgelogen door de UI. Indicatoren kloppen dus niet, of kloppen bewust niet zodat consumenten vertrouwen verliezen in zelfstandige / Apple – onafhankelijke reparateurs en ervoor kiezen om hun producten te laten repareren bij een Apple store. Daar komen ze er vaak ook snel achter dat het repareren van Apple apparatuur zo duur is dat ze bij wijze van spreken beter een nieuw product kunnen aanschaffen.
