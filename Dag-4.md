@@ -1,5 +1,3 @@
-# Dag 4
-
 ## 1. Hacking
 
 You should protect yourself from hackers. The chances of a hacker targeting you is very small. Hackers have roughly 6 ways to get into your account or device.
