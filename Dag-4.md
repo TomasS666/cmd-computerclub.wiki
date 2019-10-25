@@ -20,6 +20,8 @@ Can you spot fishing? Do the [Phishing Quiz](https://phishingquiz.withgoogle.com
 
 Ik had 8 / 8 goed. Schouderklopje voor mijzelf. Nee ik vond het wel lastig, sommige mails zijn heel overtuigend spam of fishing, maar van het gevaar van bijlagen die direct worden ingeladen als preview en dat deze ook kwaadaardige middelen kunnen bevatten was ik minder op de hoogte.
 
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%204/Fininshed-fishing-quiz.png)
+
 **Assignment 1.2**
 
 [Disable e-mail tracking](https://www.theverge.com/2019/7/3/20680903/email-pixel-trackers-how-to-stop-images-automatic-download) and remote content loading in mails.
@@ -74,8 +76,9 @@ Set your devices to [auto-lock](https://macpaw.com/how-to/lock-mac-screen) and e
 
 **Assignment 3.1**
 
-Download a couple of [Security Tools](https://objective-see.com/products.html) and try them out!
+_**Download a couple of [Security Tools](https://objective-see.com/products.html) and try them out!**_
 
+![](https://github.com/TomasS666/cmd-computerclub/blob/master/images/dag%204/Malwarebytes.png)
 **Assignment 3.2**
 
 Read about Smartphone and Tablet security on [Watch Your Hack](https://laatjeniethackmaken.nl/#telefoon-en-tablet) and apply those steps to your device. (from &#39;encryption&#39; to &#39;backup&#39;.)
